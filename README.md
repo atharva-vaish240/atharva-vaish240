@@ -17,7 +17,15 @@ AI-powered systems, and contributing to open source.
 
 I also spend a lot of time solving algorithmic problems
 and exploring backend technologies.
-
+<br>
+<p>
+  <a href="https://atharva-portfolio-blond.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-DCFCE7?style=flat&logoColor=white" />
+  </a>
+  <a href="https://medium.com/@atharvvaish11/how-i-almost-redesigned-the-entire-redis-server-architecture-2cca50b771e9">
+    <img src="https://img.shields.io/badge/📝_Blog-F3E8FF?style=flat" />
+  </a>
+</p>
 <br><br>
 
 <kbd>Code. Build. Contribute. Repeat.</kbd>
@@ -85,4 +93,8 @@ and exploring backend technologies.
 &nbsp;&nbsp;
 <a href="mailto:atharva.vaish240@gmail.com">
   <img src="https://img.icons8.com/color/48/gmail-new.png" width="40"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://atharva-portfolio-blond.vercel.app/">
+  <img src="./portfolio-favicon.svg" width="40"/>
 </a>
